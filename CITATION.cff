@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use driftanchor in your research or multi-turn LLM evaluation benchmarks, please cite it using this metadata."
+title: "driftanchor: Multi-Turn Epistemic Drift and Session Contamination Guard for Long-Horizon AI Agents"
+authors:
+  - family-names: Fadhlillah
+    given-names: Khairan Noor
+version: 0.1.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/codesbykhairannoor/driftanchor"
+keywords:
+  - ai-agents
+  - epistemic-drift
+  - sycophancy
+  - guardrails
+  - llm-security
+  - multi-turn
