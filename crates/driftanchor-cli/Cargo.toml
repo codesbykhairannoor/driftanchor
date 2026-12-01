@@ -1,0 +1,15 @@
+[package]
+name = "driftanchor-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+description = "Local CLI for auditing multi-turn conversation traces with driftanchor-core."
+keywords = ["ai", "agents", "cli", "audit", "llm"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+driftanchor-core = { path = "../driftanchor-core", version = "0.1.0" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

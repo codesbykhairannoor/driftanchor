@@ -1,0 +1,25 @@
+[package]
+name = "driftanchor-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+description = "Pure Rust epistemic claim graph, source-authority ledger, and multi-turn drift detector."
+keywords = ["ai", "agents", "guardrails", "llm", "epistemic-drift"]
+categories = ["algorithms", "text-processing"]
+
+[dependencies]
+hex = "0.4"
+hmac = "0.12"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+
+[dev-dependencies]
+criterion = "0.5"
+proptest = "1.5"
+
+[[bench]]
+name = "drift_bench"
+harness = false

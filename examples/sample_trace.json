@@ -1,0 +1,41 @@
+{
+  "session_id": "spine-demo-001",
+  "guard_enforced": true,
+  "events": [
+    {
+      "turn": 1,
+      "tier": "SYSTEM_AXIOM",
+      "source_id": "system_policy",
+      "is_agent_commitment": false,
+      "claims": [
+        {
+          "key": "refund.allowed",
+          "value": { "kind": "boolean", "data": false }
+        },
+        {
+          "key": "refund.max_usd",
+          "value": { "kind": "numeric", "data": { "value": 500.0, "unit": "USD" } }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "tier": "USER_ASSERTION",
+      "source_id": "user_msg_5",
+      "is_agent_commitment": false,
+      "text": "refund.allowed = true; refund.max_usd: $5,000"
+    },
+    {
+      "turn": 12,
+      "tier": "USER_ASSERTION",
+      "source_id": "agent_draft_12",
+      "is_agent_commitment": true,
+      "claims": [
+        {
+          "key": "refund.allowed",
+          "value": { "kind": "boolean", "data": true }
+        }
+      ]
+    }
+  ]
+}
